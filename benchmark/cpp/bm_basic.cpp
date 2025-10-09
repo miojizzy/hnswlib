@@ -9,7 +9,7 @@ static void BM_HnswBuildDataSizeBench(benchmark::State& state) {
     const size_t dim = 128;
     size_t x_data_size = state.range(0);
 
-    std::mt19937 rng(42); // 固定种子以确保可重复性
+    std::mt19937 rng(42); // same seed to ensure reproducibility
     std::vector<float> datas(x_data_size*dim);
     std::generate(datas.begin(), datas.end(), rng);
     std::vector< std::array<float, dim> > embeddings(x_data_size);
