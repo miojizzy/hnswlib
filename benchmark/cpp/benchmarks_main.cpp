@@ -5,7 +5,7 @@
 int main(int argc, char** argv) {
     ::benchmark::Initialize(&argc, argv);
     
-    RegisterHnswBenchmarks();
+    RegisterHnswBasicBenchmarks();
     
     ::benchmark::RunSpecifiedBenchmarks();
     ::benchmark::Shutdown();

@@ -22,7 +22,7 @@ FetchContent_MakeAvailable(benchmark)
 FetchContent_Declare(
   hnswlib_std
   GIT_REPOSITORY https://github.com/nmslib/hnswlib.git
-  GIT_TAG        master
+  GIT_TAG        develop
   GIT_SHALLOW    TRUE
 )
 # avoid library name conflict 
